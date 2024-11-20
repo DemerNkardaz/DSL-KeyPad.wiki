@@ -59,6 +59,7 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Șș     | <kbd>RAlt S/s</kbd                  |  `S/s` + `◌̦ `  |
 | Țț     | <kbd>RAlt T/t</kbd>                 |  `T/t` + `◌̦ `  |
 | „”      | <kbd>RAlt RShift , / RAlt .</kbd>  ||
+| «»      | <kbd>RAlt LAlt ,/.</kbd>  ||
 
 ## Gagauzça
 
@@ -84,4 +85,7 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Ññ     | <kbd>RAlt N/n</kbd>                 |  `N/n` + `◌̃ `  |
 | Óó     | <kbd>LAlt O/o</kbd>                 |  `O/o` + `◌́ `  |
 | Úú     | <kbd>LAlt U/u</kbd>                 |  `U/u` + `◌́ `  |
+| Üü     | <kbd>RAlt LShift U/u</kbd>                 |  `U/u` + `◌̈ `  |
+| «»      | <kbd>RAlt LAlt ,/.</kbd>  ||
+| “”      | <kbd>RAlt ,/.</kbd>  ||
 
