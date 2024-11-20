@@ -65,3 +65,10 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Symbol | Combination                         | Composition    |
 |--------|-------------------------------------|----------------|
 | Ää     | <kbd>RAlt LShift A/a</kbd>                 |  `A/a` + `◌̈ `  |
+| Çç     | <kbd>RAlt RShift C/c</kbd>                 |  `C/c` + `◌̧ `  |
+| Êê     | <kbd>RAlt LAlt E/e</kbd>                 |  `E/e` + `◌̂ `  |
+| Iı     | <kbd>I / RAlt LAlt RShift LShift i</kbd>                 |  `i` + `/`  |
+| İi     | <kbd>RAlt LAlt RShift LShift I / i</kbd>                 |  `I` + `◌̇ `  |
+
+
+
