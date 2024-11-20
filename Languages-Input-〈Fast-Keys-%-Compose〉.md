@@ -48,6 +48,17 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Comma                       | `◌̓ `   | <kbd>,</kbd>                             |
 | Comma Below                 | `◌̦ `   | <kbd>LShift ,</kbd>                      |
 
+## Punctuation Common
+
+| Name                        | Symbol | Combination    | Composition    |
+|-----------------------------|--------|----------------|----------------|
+| Em Dash                     | `—`   | <kbd>RAlt -</kbd>   |  `---`  |
+| En Dash                     | `–`   | <kbd>RAlt LShift -</kbd>   |  `--`  |
+| Hyphen                     | `‐`   | <kbd>RAlt LAlt -</kbd>   |  `1‐`  |
+| Non‐Breaking Hyphen                     | `‑`   | <kbd>RAlt LAlt LShift -</kbd>   |  `0‐`  |
+| Soft Hyphen                     | ``   | <kbd>LCtrl LAlt -</kbd>   |  `.-`  |
+| Ellipsis                     | `…`   | <kbd>RAlt </kbd>   |  `...`  |
+
 
 ## Limba Românească
 
@@ -85,9 +96,11 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Ññ     | <kbd>RAlt N/n</kbd>                 |  `N/n` + `◌̃ `  |
 | Óó     | <kbd>LAlt O/o</kbd>                 |  `O/o` + `◌́ `  |
 | Úú     | <kbd>LAlt U/u</kbd>                 |  `U/u` + `◌́ `  |
-| Üü     | <kbd>RAlt LShift U/u</kbd>                 |  `U/u` + `◌̈ `  |
+| Üü     | <kbd>RAlt LShift U/u</kbd>          |  `U/u` + `◌̈ `  |
 | «»      | <kbd>RAlt LAlt ,/.</kbd>  ||
 | “”      | <kbd>RAlt ,/.</kbd>  ||
+| ¡      | <kbd>RAlt 1</kbd>          |  `⮏` + `!`  |
+| ¿      | <kbd>RAlt 7</kbd>          |  `⮏` + `?`  |
 
 ## Français
 
