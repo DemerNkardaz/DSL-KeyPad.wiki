@@ -1,5 +1,20 @@
 This page contains guides how to use “Fast Keys/Compose” to write on various languages.
+
 Эта страница содержит подсказки к письмо на разных языках с использованием режимов «Быстрых ключей/Compose»
+
+## Diacritics Common
+
+|    Name    | Symbol | Combination (<kbd>LCtrl LAlt +</kbd>) |
+|------------|--------|---------------------------------------|
+| Acute      | `◌́ `   | <kbd>A</kbd> |
+| Double Acute      | `◌̋ `   | <kbd>LShift A</kbd> |
+| Breve      | `◌̆ `   | <kbd>B</kbd> |
+| Inverted Breve      | `◌̑ `   | <kbd>LShift B</kbd> |
+| Circumflex      | `◌̂ `   | <kbd>C</kbd> |
+| Caron      | `◌̌ `   | <kbd>LShift C</kbd> |
+| Cedilla      | `◌̧ `   | <kbd>RShift C</kbd> |
+
+
 
 ## Limba Românească
 
