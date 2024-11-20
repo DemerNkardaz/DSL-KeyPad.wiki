@@ -3,4 +3,5 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 
 ## Limba Românească
 
-* Ăă — [`RAlt A/a`] or [`A/a` + `◌̆ `]
+* Ăă — [<kbd>RAlt A/a<kbd>] or [`A/a` + `◌̆ `]
+* Ââ — [<kbd>RAlt LAlt A/a</kbd>] or [`A/a` + `◌̂ ` ]
