@@ -59,6 +59,17 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Soft Hyphen                     |    | <kbd>LCtrl LAlt -</kbd>   |  `.-`  |
 | Ellipsis                     | `…`   | <kbd>RAlt /</kbd>   |  `...`  |
 
+## Special Characters
+
+| Name                       | Symbol    | Combination                    | Composition    |
+|----------------------------|-----------|--------------------------------|----------------|
+| Arrows                     | `←↑↓→`    | <kbd>RAlt + Arrow Keys</kbd>   |  `<-` … `->`   |
+| Diagonal Arrows            | `↖↙↘↗`   | <kbd>RAlt + (Top/Bottom Arrow Key + Left/Right Arrow)</kbd> ||
+| Double Arrows              | `↔↕`   | <kbd>RAlt + Left to Right Arrows/Bottom to Top Arrows</kbd> ||
+| U‐Shaped Arrows            | `⮌⮍⮏⮎`  | <kbd>RAlt LShift + Arrow Keys</kbd>   ||
+| Circle Arrows              | `↺↻`  | <kbd>RAlt RShift + Arrow Keys</kbd>   ||
+
+***
 
 ## Limba Românească
 
