@@ -56,8 +56,8 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | En Dash                     | `–`   | <kbd>RAlt LShift -</kbd>   |  `--`  |
 | Hyphen                     | `‐`   | <kbd>RAlt LAlt -</kbd>   |  `1‐`  |
 | Non‐Breaking Hyphen                     | `‑`   | <kbd>RAlt LAlt LShift -</kbd>   |  `0‐`  |
-| Soft Hyphen                     | ``   | <kbd>LCtrl LAlt -</kbd>   |  `.-`  |
-| Ellipsis                     | `…`   | <kbd>RAlt </kbd>   |  `...`  |
+| Soft Hyphen                     |    | <kbd>LCtrl LAlt -</kbd>   |  `.-`  |
+| Ellipsis                     | `…`   | <kbd>RAlt [/]</kbd>   |  `...`  |
 
 
 ## Limba Românească
