@@ -89,3 +89,24 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | «»      | <kbd>RAlt LAlt ,/.</kbd>  ||
 | “”      | <kbd>RAlt ,/.</kbd>  ||
 
+## Français
+
+| Symbol | Combination                         | Composition    |
+|--------|-------------------------------------|----------------|
+| Àà     | <kbd>RShift A/a</kbd>                 |  `A/a` + `◌̀ `  |
+| Ââ     | <kbd>RAlt LAlt A/a</kbd>            |  `A/a` + `◌̂ `  |
+| Çç     | <kbd>RAlt RShift C/c</kbd>                 |  `C/c` + `◌̧ `  |
+| Éé     | <kbd>LAlt E/e</kbd>                 |  `E/e` + `◌́ `  |
+| Èè     | <kbd>RShift E/e</kbd>                 |  `E/e` + `◌̀ `  |
+| Êê     | <kbd>RAlt LAlt E/e</kbd>                 |  `E/e` + `◌̂ `  |
+| Ë⌀     | <kbd>RAlt LShift E/e</kbd>                 |  `E/e` + `◌̈ `  |
+| Îî     | <kbd>RAlt LAlt I/i</kbd>            |  `I/i` + `◌̂ `  |
+| Ïï     | <kbd>RAlt LShift I/i</kbd>                 |  `I/i` + `◌̈ `  |
+| Ôô     | <kbd>RAlt LAlt O/o</kbd>            |  `O/o` + `◌̂ `  |
+| Ùù     | <kbd>RShift U/u</kbd>                 |  `U/u` + `◌̀ `  |
+| Ûû     | <kbd>RAlt LAlt U/u</kbd>            |  `U/u` + `◌̂ `  |
+| Üü     | <kbd>RAlt LShift U/u</kbd>                 |  `U/u` + `◌̈ `  |
+| Ææ     ||  `AE/ae`  |
+| Œœ     ||  `OE/oe`  |
+
+
