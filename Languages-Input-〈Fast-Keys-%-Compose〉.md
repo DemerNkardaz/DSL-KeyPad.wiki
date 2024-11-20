@@ -2,6 +2,8 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 
 Эта страница содержит подсказки к письму на разных языках с использованием режимов «Быстрых ключей/Compose»
 
+# Common Characters
+
 ## Diacritics Common
 
 | Name                        | Symbol | Combination (<kbd>LCtrl LAlt +</kbd>)   |
@@ -70,6 +72,8 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Circle Arrows              | `↺↻`  | <kbd>RAlt RShift + Arrow Keys</kbd>   ||
 
 ***
+
+# Languages
 
 ## Limba Românească
 
