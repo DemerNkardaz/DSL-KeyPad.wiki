@@ -69,6 +69,10 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Êê     | <kbd>RAlt LAlt E/e</kbd>                 |  `E/e` + `◌̂ `  |
 | Iı     | <kbd>I / RAlt LAlt RShift LShift i</kbd>                 |  `i` + `/`  |
 | İi     | <kbd>RAlt LAlt RShift LShift I / i</kbd>                 |  `I` + `◌̇ `  |
+| Öö     | <kbd>RAlt LShift O/o</kbd>                 |  `O/o` + `◌̈ `  |
+| Şş     | <kbd>RAlt LAlt RShift S/s</kbd                  |  `S/s` + `◌̧ `  |
+| Ţţ     | <kbd>RAlt LAlt RShift T/t</kbd>                 |  `T/t` + `◌̧ `  |
+| Üü     | <kbd>RAlt LShift U/u</kbd>                 |  `U/u` + `◌̈ `  |
 
 
 
