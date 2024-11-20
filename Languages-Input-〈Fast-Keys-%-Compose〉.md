@@ -74,5 +74,14 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Ţţ     | <kbd>RAlt LAlt RShift T/t</kbd>                 |  `T/t` + `◌̧ `  |
 | Üü     | <kbd>RAlt LShift U/u</kbd>                 |  `U/u` + `◌̈ `  |
 
+## Español
 
+| Symbol | Combination                         | Composition    |
+|--------|-------------------------------------|----------------|
+| Áá     | <kbd>LAlt A/a</kbd>                 |  `A/a` + `◌́ `  |
+| Éé     | <kbd>LAlt E/e</kbd>                 |  `E/e` + `◌́ `  |
+| Íí     | <kbd>LAlt I/i</kbd>                 |  `I/i` + `◌́ `  |
+| Ññ     | <kbd>RAlt N/n</kbd>                 |  `N/n` + `◌̃ `  |
+| Óó     | <kbd>LAlt O/o</kbd>                 |  `O/o` + `◌́ `  |
+| Úú     | <kbd>LAlt U/u</kbd>                 |  `U/u` + `◌́ `  |
 
