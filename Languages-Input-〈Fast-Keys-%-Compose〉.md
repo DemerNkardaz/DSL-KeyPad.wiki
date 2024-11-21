@@ -158,7 +158,7 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ẩẩ     ||  `A/a` + `◌̂ ` + `◌̉ `                 ||
 | Ẫẫ     ||  `A/a` + `◌̂ ` + `◌̃ `                 ||
 | Ậậ     ||  `A/a` + `◌̂ ` + `◌̣ `                 ||
-| Ãã     ||  `A/a` + `◌̃ `                        | `AX/ax` |
+| Ãã     | <kbd>RAlt RShift LShìt A/a</kbd>      |  `A/a` + `◌̃ `  | `AX/ax` |
 | Ạạ     ||  `A/a` + `◌̣ `                        | `AJ/aj` |
 | Ảả     ||  `A/a` + `◌̉ `                        | `AR/ar` |
 | Đđ     | <kbd>RAlt LAlt D/d</kbd>              |  `D/d` + `◌̵ `  | `DD/dd`        |
@@ -170,12 +170,12 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ểể     ||  `E/e` + `◌̂ ` + `◌̉ `                 ||
 | Ễễ     ||  `E/e` + `◌̂ ` + `◌̃ `                 ||
 | Ệệ     ||  `E/e` + `◌̂ ` + `◌̣ `                 ||
-| Ẽẽ     ||  `E/e` + `◌̃ `                        | `EX/ex` |
+| Ẽẽ     | <kbd>RAlt RShift LShìt E/e</kbd>      |  `E/e` + `◌̃ `  | `EX/ex` |
 | Ẹẹ     ||  `E/e` + `◌̣ `                        | `EJ/ej` |
 | Ẻẻ     ||  `E/e` + `◌̉ `                        | `ER/er` |
 | Íí     | <kbd>LAlt I/i</kbd>                   |  `I/i` + `◌́ `  | `IS/is`        |
 | Ìì     | <kbd>RShift I/i</kbd>                 |  `I/i` + `◌̀ `  | `IF/if`        |
-| Ĩĩ     ||  `I/i` + `◌̃ `                        | `IX/ix` |
+| Ĩĩ     | <kbd>RAlt LAlt LShìt I/i</kbd>        |  `I/i` + `◌̃ `  | `IX/ix` |
 | Ịị     ||  `I/i` + `◌̣ `                        | `IJ/ij` |
 | Ỉỉ     ||  `I/i` + `◌̉ `                        | `IR/ir` |
 | Óó     | <kbd>LAlt O/o</kbd>                   |  `O/o` + `◌́ `  | `OS/os`        |
@@ -192,7 +192,7 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ổổ     ||  `O/o` + `◌̂ ` + `◌̉ `                 ||
 | Ỗỗ     ||  `O/o` + `◌̂ ` + `◌̃ `                 ||
 | Ộộ     ||  `O/o` + `◌̂ ` + `◌̣ `                 ||
-| Õõ     ||  `O/o` + `◌̃ `                        | `OX/ox` |
+| Õõ     | <kbd>RAlt RShift LShìt O/o</kbd>      |  `O/o` + `◌̃ `  | `OX/ox` |
 | Ọọ     ||  `O/o` + `◌̣ `                        | `OJ/oj` |
 | Ỏỏ     ||  `O/o` + `◌̉ `                        | `OR/or` |
 | Úú     | <kbd>LAlt U/u</kbd>                   |  `U/u` + `◌́ `  | `US/us`        |
@@ -203,6 +203,10 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ữữ     ||  `U/u` + `◌̛ ` + `◌̃ `                 ||
 | Ựự     ||  `U/u` + `◌̛ ` + `◌̣ `                 ||
 | Ửử     ||  `U/u` + `◌̛ ` + `◌̉ `                 ||
-
+| Ýý     | <kbd>LAlt Y/y</kbd>                   |  `Y/y` + `◌́ `  | `YS/ys`        |
+| Ỳỳ     | <kbd>RShift Y/y</kbd>                 |  `Y/y` + `◌̀ `  | `YF/yf`        |
+| Ỹỹ     | <kbd>RAlt RShift LShìt Y/y</kbd>      |  `Y/y` + `◌̃ `  | `YX/yx` |
+| Ỵỵ     ||  `Y/y` + `◌̣ `                        | `OJ/oj` |
+| Ỷỷ     ||  `Y/y` + `◌̉ `                        | `OR/or` |
 
 
