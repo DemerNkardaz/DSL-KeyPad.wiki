@@ -203,6 +203,9 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ữữ     ||  `U/u` + `◌̛ ` + `◌̃ `                 ||
 | Ựự     ||  `U/u` + `◌̛ ` + `◌̣ `                 ||
 | Ửử     ||  `U/u` + `◌̛ ` + `◌̉ `                 ||
+| Ũũ     | <kbd>RAlt RShift LShift U/u</kbd>     |  `U/u` + `◌̃ `  | `UX/ux` |
+| Ụụ     ||  `U/u` + `◌̣ `                        | `UJ/uj` |
+| Ủủ     ||  `U/u` + `◌̉ `                        | `UR/ur` |
 | Ýý     | <kbd>LAlt Y/y</kbd>                   |  `Y/y` + `◌́ `  | `YS/ys`        |
 | Ỳỳ     | <kbd>RShift Y/y</kbd>                 |  `Y/y` + `◌̀ `  | `YF/yf`        |
 | Ỹỹ     | <kbd>RAlt RShift LShift Y/y</kbd>     |  `Y/y` + `◌̃ `  | `YX/yx` |
