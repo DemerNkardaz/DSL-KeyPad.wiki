@@ -82,7 +82,7 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Ăă     | <kbd>RAlt A/a</kbd>                 |  `A/a` + `◌̆ `  |
 | Ââ     | <kbd>RAlt LAlt A/a</kbd>            |  `A/a` + `◌̂ `  |
 | Îî     | <kbd>RAlt LAlt I/i</kbd>            |  `I/i` + `◌̂ `  |
-| Șș     | <kbd>RAlt S/s</kbd                  |  `S/s` + `◌̦ `  |
+| Șș     | <kbd>RAlt S/s</kbd>                  |  `S/s` + `◌̦ `  |
 | Țț     | <kbd>RAlt T/t</kbd>                 |  `T/t` + `◌̦ `  |
 | „”      | <kbd>RAlt RShift , / RAlt .</kbd>  ||
 | «»      | <kbd>RAlt LAlt ,/.</kbd>  ||
@@ -137,4 +137,17 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Ææ     ||  `AE/ae`  |
 | Œœ     ||  `OE/oe`  |
 
+## Tiếng Việt
 
+**Note:** It has own input mode (<kbd>RAlt F2</kbd>) for easier writing. “Sequence” is a what you need to input to achieve following letter.
+
+| Symbol | Combination                           | Composition    | Sequence       |
+|--------|---------------------------------------|----------------|----------------|
+| Áá     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `  | `AS/as`        |
+| Àà     | <kbd>RShift A/a</kbd>                 |  `A/a` + `◌̀ `  | `AF/af`        |
+| Ăă     | <kbd>RAlt A/a</kbd>                   |  `A/a` + `◌̆ `  | `AW/aw`        |
+| Ắắ     ||  `A/a` + `◌̆ ` + `◌́ `  ||
+| Ằằ     ||  `A/a` + `◌̆ ` + `◌̀ `  ||
+| Ẳẳ     ||  `A/a` + `◌̆ ` + `◌̉ `  ||
+| Ẵẵ     ||  `A/a` + `◌̆ ` + `◌̃ `  ||
+| Ặặ     ||  `A/a` + `◌̆ ` + `◌̣ `  ||
