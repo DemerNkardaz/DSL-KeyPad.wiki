@@ -152,10 +152,20 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ẳẳ     ||  `A/a` + `◌̆ ` + `◌̉ `  ||
 | Ẵẵ     ||  `A/a` + `◌̆ ` + `◌̃ `  ||
 | Ặặ     ||  `A/a` + `◌̆ ` + `◌̣ `  ||
-| Ââ    | <kbd>RAlt LAlt A/a</kbd>              |  `A/a` + `◌̂ `  | `AA/aa`        |
+| Ââ     | <kbd>RAlt LAlt A/a</kbd>              |  `A/a` + `◌̂ `  | `AA/aa`        |
 | Ấấ     ||  `A/a` + `◌̂ ` + `◌́ `  ||
 | Ầầ     ||  `A/a` + `◌̂ ` + `◌̀ `  ||
 | Ẩẩ     ||  `A/a` + `◌̂ ` + `◌̉ `  ||
 | Ẫẫ     ||  `A/a` + `◌̂ ` + `◌̃ `  ||
 | Ậậ     ||  `A/a` + `◌̂ ` + `◌̣ `  ||
-| Đđ     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `  | `DD/dd`        |
+| Ảả     ||  `A/a` + `◌̉ `  | `AR/ar` |
+| Đđ     | <kbd>RAlt LAlt D/d</kbd>              |  `D/d` + `◌̵ `  | `DD/dd`        |
+| Éé     | <kbd>LAlt E/e</kbd>                   |  `E/e` + `◌́ `  | `ES/es`        |
+| Èè     | <kbd>RShift E/e</kbd>                 |  `E/e` + `◌̀ `  | `EF/ef`        |
+| Êê     | <kbd>RAlt LAlt E/e</kbd>              |  `E/e` + `◌̂ `  | `EE/ee`        |
+| Ếế     ||  `E/e` + `◌̂ ` + `◌́ `  ||
+| Ềề     ||  `E/e` + `◌̂ ` + `◌̀ `  ||
+| Ểể     ||  `E/e` + `◌̂ ` + `◌̉ `  ||
+| Ễễ     ||  `E/e` + `◌̂ ` + `◌̃ `  ||
+| Ệệ     ||  `E/e` + `◌̂ ` + `◌̣ `  ||
+| Ẻẻ     ||  `E/e` + `◌̉ `  | `ER/er` |
