@@ -234,28 +234,32 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 **Note:** It has own input mode (<kbd>RAlt RShift F2</kbd>) for easier writing. “Sequence” is a what you need to input to achieve following letter.
 You can use “\” for avoid replacement: “AA” fill give you “Ā”, but “A\A” will be “AA”.
 
-| Symbol | Combination                           | Composition    | Sequence       |
-|--------|---------------------------------------|----------------|----------------|
-| Áá     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `  | `AS/as`        |
-| Àà     | <kbd>RShift A/a</kbd>                 |  `A/a` + `◌̀ `  | `AF/af`        |
-| Āā     | <kbd>RAlt RShift A/a</kbd>            |  `A/a` + `◌̄ `  | `AA/aa`        |
-| Ǎǎ     |                                       |  `A/a` + `◌̌ `  | `AV/av`        |
-| Éé     | <kbd>LAlt E/e</kbd>                   |  `E/e` + `◌́ `  | `ES/es`        |
-| Èè     | <kbd>RShift E/e</kbd>                 |  `E/e` + `◌̀ `  | `EF/ef`        |
-| Ēē     | <kbd>RAlt RShift E/e</kbd>            |  `E/e` + `◌̄ `  | `EE/ee`        |
-| Ěě     | <kbd>RAlt LAlt LShift E/e</kbd>       |  `E/e` + `◌̌ `  | `EV/ev`        |
-| Íí     | <kbd>LAlt I/i</kbd>                   |  `I/i` + `◌́ `  | `IS/is`        |
-| Ìì     | <kbd>RShift I/i</kbd>                 |  `I/i` + `◌̀ `  | `IF/if`        |
-| Īī     | <kbd>RAlt RShift I/i</kbd>            |  `I/i` + `◌̄ `  | `II/iI`        |
-| Ǐǐ     | <kbd>RAlt LAlt LShift I/i</kbd>       |  `I/i` + `◌̌ `  | `IV/iv`        |
-| Óó     | <kbd>LAlt O/o</kbd>                   |  `O/o` + `◌́ `  | `OS/os`        |
-| Òò     | <kbd>RShift O/o</kbd>                 |  `O/o` + `◌̀ `  | `OF/of`        |
-| Ōō     | <kbd>RAlt RShift O/o</kbd>            |  `O/o` + `◌̄ `  | `OO/oo`        |
-| Ǒǒ     | <kbd>RAlt LAlt LShift O/o</kbd>       |  `O/o` + `◌̌ `  | `OV/uv`        |
-| Úú     | <kbd>LAlt U/u</kbd>                   |  `U/u` + `◌́ `  | `US/us`        |
-| Ùù     | <kbd>RShift U/u</kbd>                 |  `U/u` + `◌̀ `  | `UF/uf`        |
-| Ūū     | <kbd>RAlt RShift U/u</kbd>            |  `U/u` + `◌̄ `  | `UU/uu`        |
-| Ǔǔ     |                                       |  `U/u` + `◌̌ `  | `UV/uv`        |
-| Üü     |                                       |  `U/u` + `◌̈ `  | `U8/u8`        |
+| Symbol | Combination                           | Composition           | Sequence       |
+|--------|---------------------------------------|-----------------------|----------------|
+| Áá     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `         | `AS/as`        |
+| Àà     | <kbd>RShift A/a</kbd>                 |  `A/a` + `◌̀ `         | `AF/af`        |
+| Āā     | <kbd>RAlt RShift A/a</kbd>            |  `A/a` + `◌̄ `         | `AA/aa`        |
+| Ǎǎ     |                                       |  `A/a` + `◌̌ `         | `AV/av`        |
+| Éé     | <kbd>LAlt E/e</kbd>                   |  `E/e` + `◌́ `         | `ES/es`        |
+| Èè     | <kbd>RShift E/e</kbd>                 |  `E/e` + `◌̀ `         | `EF/ef`        |
+| Ēē     | <kbd>RAlt RShift E/e</kbd>            |  `E/e` + `◌̄ `         | `EE/ee`        |
+| Ěě     | <kbd>RAlt LAlt LShift E/e</kbd>       |  `E/e` + `◌̌ `         | `EV/ev`        |
+| Íí     | <kbd>LAlt I/i</kbd>                   |  `I/i` + `◌́ `         | `IS/is`        |
+| Ìì     | <kbd>RShift I/i</kbd>                 |  `I/i` + `◌̀ `         | `IF/if`        |
+| Īī     | <kbd>RAlt RShift I/i</kbd>            |  `I/i` + `◌̄ `         | `II/iI`        |
+| Ǐǐ     | <kbd>RAlt LAlt LShift I/i</kbd>       |  `I/i` + `◌̌ `         | `IV/iv`        |
+| Óó     | <kbd>LAlt O/o</kbd>                   |  `O/o` + `◌́ `         | `OS/os`        |
+| Òò     | <kbd>RShift O/o</kbd>                 |  `O/o` + `◌̀ `         | `OF/of`        |
+| Ōō     | <kbd>RAlt RShift O/o</kbd>            |  `O/o` + `◌̄ `         | `OO/oo`        |
+| Ǒǒ     | <kbd>RAlt LAlt LShift O/o</kbd>       |  `O/o` + `◌̌ `         | `OV/uv`        |
+| Úú     | <kbd>LAlt U/u</kbd>                   |  `U/u` + `◌́ `         | `US/us`        |
+| Ùù     | <kbd>RShift U/u</kbd>                 |  `U/u` + `◌̀ `         | `UF/uf`        |
+| Ūū     | <kbd>RAlt RShift U/u</kbd>            |  `U/u` + `◌̄ `         | `UU/uu`        |
+| Ǔǔ     |                                       |  `U/u` + `◌̌ `         | `UV/uv`        |
+| Üü     |                                       |  `U/u` + `◌̈ `         | `U8/u8`        |
+| Ǘǘ     |                                       |  `U/u` + `◌̈ ` + `◌́ `  | `U1/u1`        |
+| Ǜǜ     |                                       |  `U/u` + `◌̈ ` + `◌̀ `  | `U2/u2`        |
+| Ǚǚ     |                                       |  `U/u` + `◌̈ ` + `◌̌ `  | `U3/u3`        |
+| Ǖǖ     |                                       |  `U/u` + `◌̈ ` + `◌̄ `  | `U4/u4`        |
 
 
