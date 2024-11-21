@@ -214,17 +214,19 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 
 ### [Jarai](https://en.wikipedia.org/wiki/Jarai_language) Extension for Tiếng Việt
 
-| Čč     | <kbd>RAlt LAlt LShift C/c</kbd>              |  `C/c` + `◌̌ `  | `CZ/cz`        |
-| Ƀƀ     | <kbd>RAlt LShift B/b</kbd>                   |  `B/b` + `◌̵ `  | `BB/bb`        |
-| Ĕĕ     |                                              |  `E/e` + `◌̆ `  | `EW/ew`        |
-| Ěě     | <kbd>RAlt LAlt LShift E/e</kbd>              |  `E/e` + `◌̌ `  | `EZ/ez`        |
-| Ĭĭ     | <kbd>RAlt I/i</kbd>                          |  `I/i` + `◌̆ `  | `IW/iw`        |
-| Ññ     | <kbd>RAlt N/n</kbd>                          |  `N/n` + `◌̃ `  | `NN/nn`        |
-| Ŏŏ     |                                              |  `O/o` + `◌̆ `  | `OQ/oq`        |
-| Ǒǒ     | <kbd>RAlt LAlt LShift O/o</kbd>              |  `O/o` + `◌̌ `  | `OZ/oz`        |
-| Öö     | <kbd>RAlt LShift O/o</kbd>                   |  `O/o` + `◌̈ `  | `O8/o8`        |
-| Ŭŭ     |                                              |  `U/u` + `◌̆ `  | `UQ/uq`        |
-| Üü     | <kbd>RAlt U/u</kbd>                          |  `U/u` + `◌̈ `  | `U8/u8`        |
+| Symbol | Combination                           | Composition    | Sequence       |
+|--------|---------------------------------------|----------------|----------------|
+| Čč     | <kbd>RAlt LAlt LShift C/c</kbd>       |  `C/c` + `◌̌ `  | `CZ/cz`        |
+| Ƀƀ     | <kbd>RAlt LShift B/b</kbd>            |  `B/b` + `◌̵ `  | `BB/bb`        |
+| Ĕĕ     |                                       |  `E/e` + `◌̆ `  | `EW/ew`        |
+| Ěě     | <kbd>RAlt LAlt LShift E/e</kbd>       |  `E/e` + `◌̌ `  | `EZ/ez`        |
+| Ĭĭ     | <kbd>RAlt I/i</kbd>                   |  `I/i` + `◌̆ `  | `IW/iw`        |
+| Ññ     | <kbd>RAlt N/n</kbd>                   |  `N/n` + `◌̃ `  | `NN/nn`        |
+| Ŏŏ     |                                       |  `O/o` + `◌̆ `  | `OQ/oq`        |
+| Ǒǒ     | <kbd>RAlt LAlt LShift O/o</kbd>       |  `O/o` + `◌̌ `  | `OZ/oz`        |
+| Öö     | <kbd>RAlt LShift O/o</kbd>            |  `O/o` + `◌̈ `  | `O8/o8`        |
+| Ŭŭ     |                                       |  `U/u` + `◌̆ `  | `UQ/uq`        |
+| Üü     | <kbd>RAlt U/u</kbd>                   |  `U/u` + `◌̈ `  | `U8/u8`        |
 
 
 ## Pīnyīn (汉语拼音, Hànyǔ Pīnyīn)
