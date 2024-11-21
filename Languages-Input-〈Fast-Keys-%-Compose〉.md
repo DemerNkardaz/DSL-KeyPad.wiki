@@ -142,75 +142,75 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 **Note:** It has own input mode (<kbd>RAlt F2</kbd>) for easier writing. “Sequence” is a what you need to input to achieve following letter.
 You can use “\” for avoid replacement: “AA” fill give you “Â”, but “A\A” will be “AA”.
 
-| Symbol | Combination                           | Composition    | Sequence       |
-|--------|---------------------------------------|----------------|----------------|
-| Áá     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `  | `AS/as`        |
-| Àà     | <kbd>RShift A/a</kbd>                 |  `A/a` + `◌̀ `  | `AF/af`        |
-| Ăă     | <kbd>RAlt A/a</kbd>                   |  `A/a` + `◌̆ `  | `AW/aw`        |
-| Ắắ     ||  `A/a` + `◌̆ ` + `◌́ `                 ||
-| Ằằ     ||  `A/a` + `◌̆ ` + `◌̀ `                 ||
-| Ẳẳ     ||  `A/a` + `◌̆ ` + `◌̉ `                 ||
-| Ẵẵ     ||  `A/a` + `◌̆ ` + `◌̃ `                 ||
-| Ặặ     ||  `A/a` + `◌̆ ` + `◌̣ `                 ||
-| Ââ     | <kbd>RAlt LAlt A/a</kbd>              |  `A/a` + `◌̂ `  | `AA/aa`        |
-| Ấấ     ||  `A/a` + `◌̂ ` + `◌́ `                 ||
-| Ầầ     ||  `A/a` + `◌̂ ` + `◌̀ `                 ||
-| Ẩẩ     ||  `A/a` + `◌̂ ` + `◌̉ `                 ||
-| Ẫẫ     ||  `A/a` + `◌̂ ` + `◌̃ `                 ||
-| Ậậ     ||  `A/a` + `◌̂ ` + `◌̣ `                 ||
-| Ãã     | <kbd>RAlt RShift LShift A/a</kbd>     |  `A/a` + `◌̃ `  | `AX/ax` |
-| Ạạ     ||  `A/a` + `◌̣ `                        | `AJ/aj` |
-| Ảả     ||  `A/a` + `◌̉ `                        | `AR/ar` |
-| Đđ     | <kbd>RAlt LAlt D/d</kbd>              |  `D/d` + `◌̵ `  | `DD/dd`        |
-| Éé     | <kbd>LAlt E/e</kbd>                   |  `E/e` + `◌́ `  | `ES/es`        |
-| Èè     | <kbd>RShift E/e</kbd>                 |  `E/e` + `◌̀ `  | `EF/ef`        |
-| Êê     | <kbd>RAlt LAlt E/e</kbd>              |  `E/e` + `◌̂ `  | `EE/ee`        |
-| Ếế     ||  `E/e` + `◌̂ ` + `◌́ `                 ||
-| Ềề     ||  `E/e` + `◌̂ ` + `◌̀ `                 ||
-| Ểể     ||  `E/e` + `◌̂ ` + `◌̉ `                 ||
-| Ễễ     ||  `E/e` + `◌̂ ` + `◌̃ `                 ||
-| Ệệ     ||  `E/e` + `◌̂ ` + `◌̣ `                 ||
-| Ẽẽ     | <kbd>RAlt RShift LShift E/e</kbd>     |  `E/e` + `◌̃ `  | `EX/ex` |
-| Ẹẹ     ||  `E/e` + `◌̣ `                        | `EJ/ej` |
-| Ẻẻ     ||  `E/e` + `◌̉ `                        | `ER/er` |
-| Íí     | <kbd>LAlt I/i</kbd>                   |  `I/i` + `◌́ `  | `IS/is`        |
-| Ìì     | <kbd>RShift I/i</kbd>                 |  `I/i` + `◌̀ `  | `IF/if`        |
-| Ĩĩ     | <kbd>RAlt LAlt LShift I/i</kbd>       |  `I/i` + `◌̃ `  | `IX/ix` |
-| Ịị     ||  `I/i` + `◌̣ `                        | `IJ/ij` |
-| Ỉỉ     ||  `I/i` + `◌̉ `                        | `IR/ir` |
-| Óó     | <kbd>LAlt O/o</kbd>                   |  `O/o` + `◌́ `  | `OS/os`        |
-| Òò     | <kbd>RShift O/o</kbd>                 |  `O/o` + `◌̀ `  | `OF/of`        |
-| Ơơ     |                                       |  `O/o` + `◌̆ `  | `OW/ow`        |
-| Ớớ     ||  `O/o` + `◌̛ ` + `◌́ `                 ||
-| Ờờ     ||  `O/o` + `◌̛ ` + `◌̀ `                 ||
-| Ỡỡ     ||  `O/o` + `◌̛ ` + `◌̃ `                 ||
-| Ợợ     ||  `O/o` + `◌̛ ` + `◌̣ `                 ||
-| Ởở     ||  `O/o` + `◌̛ ` + `◌̉ `                 ||
-| Ôô     | <kbd>RAlt LAlt A/a</kbd>              |  `O/o` + `◌̂ `  | `OO/oo`        |
-| Ốố     ||  `O/o` + `◌̂ ` + `◌́ `                 ||
-| Ồồ     ||  `O/o` + `◌̂ ` + `◌̀ `                 ||
-| Ổổ     ||  `O/o` + `◌̂ ` + `◌̉ `                 ||
-| Ỗỗ     ||  `O/o` + `◌̂ ` + `◌̃ `                 ||
-| Ộộ     ||  `O/o` + `◌̂ ` + `◌̣ `                 ||
-| Õõ     | <kbd>RAlt RShift LShift O/o</kbd>     |  `O/o` + `◌̃ `  | `OX/ox` |
-| Ọọ     ||  `O/o` + `◌̣ `                        | `OJ/oj` |
-| Ỏỏ     ||  `O/o` + `◌̉ `                        | `OR/or` |
-| Úú     | <kbd>LAlt U/u</kbd>                   |  `U/u` + `◌́ `  | `US/us`        |
-| Ùù     | <kbd>RShift U/u</kbd>                 |  `U/u` + `◌̀ `  | `UF/uf`        |
-| Ưư     |                                       |  `U/u` + `◌̆ `  | `UW/uw`        |
-| Ứứ     ||  `U/u` + `◌̛ ` + `◌́ `                 ||
-| Ừừ     ||  `U/u` + `◌̛ ` + `◌̀ `                 ||
-| Ữữ     ||  `U/u` + `◌̛ ` + `◌̃ `                 ||
-| Ựự     ||  `U/u` + `◌̛ ` + `◌̣ `                 ||
-| Ửử     ||  `U/u` + `◌̛ ` + `◌̉ `                 ||
-| Ũũ     | <kbd>RAlt RShift LShift U/u</kbd>     |  `U/u` + `◌̃ `  | `UX/ux` |
-| Ụụ     ||  `U/u` + `◌̣ `                        | `UJ/uj` |
-| Ủủ     ||  `U/u` + `◌̉ `                        | `UR/ur` |
-| Ýý     | <kbd>LAlt Y/y</kbd>                   |  `Y/y` + `◌́ `  | `YS/ys`        |
-| Ỳỳ     | <kbd>RShift Y/y</kbd>                 |  `Y/y` + `◌̀ `  | `YF/yf`        |
-| Ỹỹ     | <kbd>RAlt RShift LShift Y/y</kbd>     |  `Y/y` + `◌̃ `  | `YX/yx` |
-| Ỵỵ     ||  `Y/y` + `◌̣ `                        | `YJ/yj` |
-| Ỷỷ     ||  `Y/y` + `◌̉ `                        | `YR/yr` |
+| Symbol | Combination                           | Composition          | Sequence       |
+|--------|---------------------------------------|----------------------|----------------|
+| Áá     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `        | `AS/as`        |
+| Àà     | <kbd>RShift A/a</kbd>                 |  `A/a` + `◌̀ `        | `AF/af`        |
+| Ăă     | <kbd>RAlt A/a</kbd>                   |  `A/a` + `◌̆ `        | `AW/aw`        |
+| Ắắ     |                                       |  `A/a` + `◌̆ ` + `◌́ ` | `Q1/Q1`        |
+| Ằằ     |                                       |  `A/a` + `◌̆ ` + `◌̀ ` | `Q2/q2`        |
+| Ẳẳ     |                                       |  `A/a` + `◌̆ ` + `◌̉ ` | `Q3/q3`        |
+| Ặặ     |                                       |  `A/a` + `◌̆ ` + `◌̣ ` | `Q4/q4`        |
+| Ẵẵ     |                                       |  `A/a` + `◌̆ ` + `◌̃ ` | `Q5/q5`        |
+| Ââ     | <kbd>RAlt LAlt A/a</kbd>              |  `A/a` + `◌̂ `        | `AA/aa`        |
+| Ấấ     |                                       |  `A/a` + `◌̂ ` + `◌́ ` | `A1/a1`        |
+| Ầầ     |                                       |  `A/a` + `◌̂ ` + `◌̀ ` | `A2/a2`        |
+| Ẩẩ     |                                       |  `A/a` + `◌̂ ` + `◌̉ ` | `A3/a3`        |
+| Ậậ     |                                       |  `A/a` + `◌̂ ` + `◌̣ ` | `A4/a4`        |
+| Ẫẫ     |                                       |  `A/a` + `◌̂ ` + `◌̃ ` | `A5/a5`        |
+| Ãã     | <kbd>RAlt RShift LShift A/a</kbd>     |  `A/a` + `◌̃ `        | `AX/ax`        |
+| Ạạ     |                                       |  `A/a` + `◌̣ `        | `AJ/aj`        |
+| Ảả     |                                       |  `A/a` + `◌̉ `        | `AR/ar`        |
+| Đđ     | <kbd>RAlt LAlt D/d</kbd>              |  `D/d` + `◌̵ `        | `DD/dd`        |
+| Éé     | <kbd>LAlt E/e</kbd>                   |  `E/e` + `◌́ `        | `ES/es`        |
+| Èè     | <kbd>RShift E/e</kbd>                 |  `E/e` + `◌̀ `        | `EF/ef`        |
+| Êê     | <kbd>RAlt LAlt E/e</kbd>              |  `E/e` + `◌̂ `        | `EE/ee`        |
+| Ếế     |                                       |  `E/e` + `◌̂ ` + `◌́ ` | `E1/e1`        |
+| Ềề     |                                       |  `E/e` + `◌̂ ` + `◌̀ ` | `E2/e2`        |
+| Ểể     |                                       |  `E/e` + `◌̂ ` + `◌̉ ` | `E3/e3`        |
+| Ệệ     |                                       |  `E/e` + `◌̂ ` + `◌̣ ` | `E4/e4`        |
+| Ễễ     |                                       |  `E/e` + `◌̂ ` + `◌̃ ` | `E5/e5`        |
+| Ẽẽ     | <kbd>RAlt RShift LShift E/e</kbd>     |  `E/e` + `◌̃ `        | `EX/ex`        |
+| Ẹẹ     |                                       |  `E/e` + `◌̣ `        | `EJ/ej`        |
+| Ẻẻ     |                                       |  `E/e` + `◌̉ `        | `ER/er`        |
+| Íí     | <kbd>LAlt I/i</kbd>                   |  `I/i` + `◌́ `        | `IS/is`        |
+| Ìì     | <kbd>RShift I/i</kbd>                 |  `I/i` + `◌̀ `        | `IF/if`        |
+| Ĩĩ     | <kbd>RAlt LAlt LShift I/i</kbd>       |  `I/i` + `◌̃ `        | `IX/ix`        |
+| Ịị     |                                       |  `I/i` + `◌̣ `        | `IJ/ij`        |
+| Ỉỉ     |                                       |  `I/i` + `◌̉ `        | `IR/ir`        |
+| Óó     | <kbd>LAlt O/o</kbd>                   |  `O/o` + `◌́ `        | `OS/os`        |
+| Òò     | <kbd>RShift O/o</kbd>                 |  `O/o` + `◌̀ `        | `OF/of`        |
+| Ôô     | <kbd>RAlt LAlt A/a</kbd>              |  `O/o` + `◌̂ `        | `OO/oo`        |
+| Ốố     |                                       |  `O/o` + `◌̂ ` + `◌́ ` | `O1/o1`        |
+| Ồồ     |                                       |  `O/o` + `◌̂ ` + `◌̀ ` | `O2/o2`        |
+| Ổổ     |                                       |  `O/o` + `◌̂ ` + `◌̉ ` | `O3/o3`        |
+| Ộộ     |                                       |  `O/o` + `◌̂ ` + `◌̣ ` | `O4/o4`        |
+| Ỗỗ     |                                       |  `O/o` + `◌̂ ` + `◌̃ ` | `O5/o5`        |
+| Ơơ     |                                       |  `O/o` + `◌̆ `        | `OW/ow`        |
+| Ớớ     |                                       |  `O/o` + `◌̛ ` + `◌́ ` | `P1/p1`        |
+| Ờờ     |                                       |  `O/o` + `◌̛ ` + `◌̀ ` | `P2/p2`        |
+| Ởở     |                                       |  `O/o` + `◌̛ ` + `◌̉ ` | `P3/p3`        |
+| Ợợ     |                                       |  `O/o` + `◌̛ ` + `◌̣ ` | `P4/p4`        |
+| Ỡỡ     |                                       |  `O/o` + `◌̛ ` + `◌̃ ` | `P5/p5`        |
+| Õõ     | <kbd>RAlt RShift LShift O/o</kbd>     |  `O/o` + `◌̃ `        | `OX/ox`        |
+| Ọọ     |                                       |  `O/o` + `◌̣ `        | `OJ/oj`        |
+| Ỏỏ     |                                       |  `O/o` + `◌̉ `        | `OR/or`        |
+| Úú     | <kbd>LAlt U/u</kbd>                   |  `U/u` + `◌́ `        | `US/us`        |
+| Ùù     | <kbd>RShift U/u</kbd>                 |  `U/u` + `◌̀ `        | `UF/uf`        |
+| Ưư     |                                       |  `U/u` + `◌̆ `        | `UW/uw`        |
+| Ứứ     |                                       |  `U/u` + `◌̛ ` + `◌́ ` | `U1/u5`        |
+| Ừừ     |                                       |  `U/u` + `◌̛ ` + `◌̀ ` | `U2/u5`        |
+| Ửử     |                                       |  `U/u` + `◌̛ ` + `◌̉ ` | `U3/u5`        |
+| Ựự     |                                       |  `U/u` + `◌̛ ` + `◌̣ ` | `U4/u5`        |
+| Ữữ     |                                       |  `U/u` + `◌̛ ` + `◌̃ ` | `U5/u5`        |
+| Ũũ     | <kbd>RAlt RShift LShift U/u</kbd>     |  `U/u` + `◌̃ `        | `UX/ux`        |
+| Ụụ     |                                       |  `U/u` + `◌̣ `        | `UJ/uj`        |
+| Ủủ     |                                       |  `U/u` + `◌̉ `        | `UR/ur`        |
+| Ýý     | <kbd>LAlt Y/y</kbd>                   |  `Y/y` + `◌́ `        | `YS/ys`        |
+| Ỳỳ     | <kbd>RShift Y/y</kbd>                 |  `Y/y` + `◌̀ `        | `YF/yf`        |
+| Ỹỹ     | <kbd>RAlt RShift LShift Y/y</kbd>     |  `Y/y` + `◌̃ `        | `YX/yx`        |
+| Ỵỵ     |                                       |  `Y/y` + `◌̣ `        | `YJ/yj`        |
+| Ỷỷ     |                                       |  `Y/y` + `◌̉ `        | `YR/yr`        |
 
 ### [Jơrai](https://en.wikipedia.org/wiki/Jarai_language) Extension
 
