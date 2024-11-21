@@ -225,8 +225,8 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ŏŏ     |                                       |  `O/o` + `◌̆ `  | `OQ/oq`        |
 | Ǒǒ     | <kbd>RAlt LAlt LShift O/o</kbd>       |  `O/o` + `◌̌ `  | `OZ/oz`        |
 | Öö     | <kbd>RAlt LShift O/o</kbd>            |  `O/o` + `◌̈ `  | `O8/o8`        |
-| Ŭŭ     |                                       |  `U/u` + `◌̆ `  | `UQ/uq`        |
-| Üü     | <kbd>RAlt U/u</kbd>                   |  `U/u` + `◌̈ `  | `U8/u8`        |
+| Ŭŭ     | <kbd>RAlt U/u</kbd>                   |  `U/u` + `◌̆ `  | `UQ/uq`        |
+| Üü     |                                       |  `U/u` + `◌̈ `  | `U8/u8`        |
 
 
 ## Pīnyīn (汉语拼音, Hànyǔ Pīnyīn)
