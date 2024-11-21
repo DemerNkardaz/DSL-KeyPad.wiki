@@ -182,6 +182,9 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Òò     | <kbd>RShift O/o</kbd>                 |  `O/o` + `◌̀ `  | `OF/of`        |
 | Ơơ     |                                       |  `O/o` + `◌̆ `  | `OW/ow`        |
 | Ớớ     ||  `O/o` + `◌̂ ` + `◌́ `                 ||
+| Ờờ     ||  `O/o` + `◌̂ ` + `◌̀ `                 ||
+| Ỡỡ     ||  `O/o` + `◌̂ ` + `◌̃ `                 ||
+| Ợợ     ||  `O/o` + `◌̂ ` + `◌̣ `                 ||
 | Ởở     ||  `O/o` + `◌̂ ` + `◌̉ `                 ||
 | Ôô     | <kbd>RAlt LAlt A/a</kbd>              |  `O/o` + `◌̂ `  | `OO/oo`        |
 | Ốố     ||  `O/o` + `◌̂ ` + `◌́ `                 ||
