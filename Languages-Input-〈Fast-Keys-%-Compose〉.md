@@ -140,6 +140,7 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 ## Tiếng Việt
 
 **Note:** It has own input mode (<kbd>RAlt F2</kbd>) for easier writing. “Sequence” is a what you need to input to achieve following letter.
+You can use “\” for avoid replacement: “AA” fill give you “Â”, but “A\A” will be “AA”.
 
 | Symbol | Combination                           | Composition    | Sequence       |
 |--------|---------------------------------------|----------------|----------------|
@@ -151,3 +152,10 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 | Ẳẳ     ||  `A/a` + `◌̆ ` + `◌̉ `  ||
 | Ẵẵ     ||  `A/a` + `◌̆ ` + `◌̃ `  ||
 | Ặặ     ||  `A/a` + `◌̆ ` + `◌̣ `  ||
+| Ââ    | <kbd>RAlt LAlt A/a</kbd>              |  `A/a` + `◌̂ `  | `AA/aa`        |
+| Ấấ     ||  `A/a` + `◌̂ ` + `◌́ `  ||
+| Ầầ     ||  `A/a` + `◌̂ ` + `◌̀ `  ||
+| Ẩẩ     ||  `A/a` + `◌̂ ` + `◌̉ `  ||
+| Ẫẫ     ||  `A/a` + `◌̂ ` + `◌̃ `  ||
+| Ậậ     ||  `A/a` + `◌̂ ` + `◌̣ `  ||
+| Đđ     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `  | `DD/dd`        |
