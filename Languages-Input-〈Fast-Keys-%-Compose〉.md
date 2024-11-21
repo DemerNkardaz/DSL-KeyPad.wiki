@@ -212,7 +212,7 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ỵỵ     ||  `Y/y` + `◌̣ `                        | `YJ/yj` |
 | Ỷỷ     ||  `Y/y` + `◌̉ `                        | `YR/yr` |
 
-### [Jarai](https://en.wikipedia.org/wiki/Jarai_language) Extension for Tiếng Việt
+### [Jơrai](https://en.wikipedia.org/wiki/Jarai_language) Extension
 
 | Symbol | Combination                           | Composition    | Sequence       |
 |--------|---------------------------------------|----------------|----------------|
