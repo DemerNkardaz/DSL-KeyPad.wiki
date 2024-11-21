@@ -256,5 +256,6 @@ You can use “\” for avoid replacement: “AA” fill give you “Ā”, but
 | Ùù     | <kbd>RShift U/u</kbd>                 |  `U/u` + `◌̀ `  | `UF/uf`        |
 | Ūū     | <kbd>RAlt RShift U/u</kbd>            |  `U/u` + `◌̄ `  | `UU/uu`        |
 | Ǔǔ     |                                       |  `U/u` + `◌̌ `  | `UV/uv`        |
+| Üü     |                                       |  `U/u` + `◌̈ `  | `U8/u8`        |
 
 
