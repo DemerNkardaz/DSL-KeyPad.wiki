@@ -221,6 +221,11 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 |--------------------|------------------------------|---------------------------|
 | ƯƠ, ươ             | `WUO/wuo`                    | `Swuong` → `Sương`        |
 | ƯƠ(‐NG), ươ(‐ng)   | `UONGW/uongw`                | `Huongw` → `Hương`        |
+| ƯỚ(‐NG), ướ(‐ng)   | `UONG1/uong1`                | `Vuong1` → `Vướng`        |
+| ƯỜ(‐NG), ườ(‐ng)   | `UONG2/uong2`                | `Duong2` → `Dường`        |
+| ƯỞ(‐NG), ưở(‐ng)   | `UONG3/uong3`                | `Uong3` → `Ưởng`          |
+| ƯỢ(‐NG), ượ(‐ng)   | `UONG4/uong4`                | `Nguong4` → `Ngượng`      |
+| ƯỠ(‐NG), ưỡ(‐ng)   | `UONG5/uong5`                |                           |
 
 ### [Jơrai](https://en.wikipedia.org/wiki/Jarai_language) Extension
 
