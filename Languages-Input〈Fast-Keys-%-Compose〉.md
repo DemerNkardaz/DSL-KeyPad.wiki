@@ -226,6 +226,18 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | ƯỞ(‐NG), ưở(‐ng)   | `UONG3/uong3`                | `Uong3` → `Ưởng`          |
 | ƯỢ(‐NG), ượ(‐ng)   | `UONG4/uong4`                | `Nguong4` → `Ngượng`      |
 | ƯỠ(‐NG), ưỡ(‐ng)   | `UONG5/uong5`                |                           |
+| ƯÔ(‐C), ưô(‐c)     | `UOCW/uocw`                  |                           |
+| ƯỐ(‐C), ưố(‐c)     | `UOC1/uoc1`                  |                           |
+| ƯỒ(‐C), ưồ(‐c)     | `UOC2/uoc2`                  |                           |
+| ƯỔ(‐C), ưổ(‐c)     | `UOC3/uoc3`                  |                           |
+| ƯỘ(‐C), ưộ(‐c)     | `UOC4/uoc4`                  |                           |
+| ƯỖ(‐C), ưỗ(‐c)     | `UOC5/uoc5`                  |                           |
+| ƯƠ(‐C), ươ(‐c)     | `UPCW/upcw`                  |                           |
+| ƯỚ(‐C), ướ(‐c)     | `UPC1/upc1`                  |                           |
+| ƯỜ(‐C), ườ(‐c)     | `UPC2/upc2`                  |                           |
+| ƯỞ(‐C), ưở(‐c)     | `UPC3/upc3`                  |                           |
+| ƯỢ(‐C), ượ(‐c)     | `UPC4/upc4`                  |                           |
+| ƯỠ(‐C), ưỡ(‐c)     | `UPC5/upc5`                  |                           |
 
 ### [Jơrai](https://en.wikipedia.org/wiki/Jarai_language) Extension
 
