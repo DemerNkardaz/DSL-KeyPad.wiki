@@ -168,11 +168,11 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Éé     | <kbd>LAlt E/e</kbd>                   |  `E/e` + `◌́ `        | `ES/es`        |
 | Èè     | <kbd>RShift E/e</kbd>                 |  `E/e` + `◌̀ `        | `EF/ef`        |
 | Êê     | <kbd>RAlt LAlt E/e</kbd>              |  `E/e` + `◌̂ `        | `EE/ee`        |
-| Ếế     |                                       |  `E/e` + `◌̂ ` + `◌́ ` | `E1/e1`        |
-| Ềề     |                                       |  `E/e` + `◌̂ ` + `◌̀ ` | `E2/e2`        |
-| Ểể     |                                       |  `E/e` + `◌̂ ` + `◌̉ ` | `E3/e3`        |
-| Ệệ     |                                       |  `E/e` + `◌̂ ` + `◌̣ ` | `E4/e4`        |
-| Ễễ     |                                       |  `E/e` + `◌̂ ` + `◌̃ ` | `E5/e5`        |
+| Ếế     |                                       |  `E/e` + `◌̂ ` + `◌́ ` | `EES/ees` or `E1/e1`        |
+| Ềề     |                                       |  `E/e` + `◌̂ ` + `◌̀ ` | `EEF/eef` or `E2/e2`        |
+| Ểể     |                                       |  `E/e` + `◌̂ ` + `◌̉ ` | `EER/eer` or `E3/e3`        |
+| Ệệ     |                                       |  `E/e` + `◌̂ ` + `◌̣ ` | `EEJ/eej` or `E4/e4`        |
+| Ễễ     |                                       |  `E/e` + `◌̂ ` + `◌̃ ` | `EEX/eex` or `E5/e5`        |
 | Ẽẽ     | <kbd>RAlt RShift LShift E/e</kbd>     |  `E/e` + `◌̃ `        | `EX/ex`        |
 | Ẹẹ     |                                       |  `E/e` + `◌̣ `        | `EJ/ej`        |
 | Ẻẻ     |                                       |  `E/e` + `◌̉ `        | `ER/er`        |
