@@ -215,11 +215,12 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ỵỵ     |                                       |  `Y/y` + `◌̣ `        | `YJ/yj`        |
 | Ỷỷ     |                                       |  `Y/y` + `◌̉ `        | `YR/yr`        |
 
-**Extra**
+**Extra sequences**
 
-| Symbol | Extra Sequence           | Sample                |
-|--------|--------------------------|-----------------------|
-| ƯƠươ   | `WUO/wuo`                | `Swuong` → `Sương`    |
+| Symbol             | Extra Sequence               | Sample                    |
+|--------------------|------------------------------|---------------------------|
+| ƯƠ, ươ             | `WUO/wuo`                    | `Swuong` → `Sương`        |
+| ƯƠ(‐NG), ươ(‐ng)   | `UONGW/uongw`                | `Huongw` → `Hương`        |
 
 ### [Jơrai](https://en.wikipedia.org/wiki/Jarai_language) Extension
 
