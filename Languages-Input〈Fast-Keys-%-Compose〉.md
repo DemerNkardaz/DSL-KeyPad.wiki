@@ -150,17 +150,17 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Áá     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `        | `AS/as`        |
 | Àà     | <kbd>RShift A/a</kbd>                 |  `A/a` + `◌̀ `        | `AF/af`        |
 | Ââ     | <kbd>RAlt LAlt A/a</kbd>              |  `A/a` + `◌̂ `        | `AA/aa`        |
-| Ấấ     |                                       |  `A/a` + `◌̂ ` + `◌́ ` | `A1/a1`        |
-| Ầầ     |                                       |  `A/a` + `◌̂ ` + `◌̀ ` | `A2/a2`        |
-| Ẩẩ     |                                       |  `A/a` + `◌̂ ` + `◌̉ ` | `A3/a3`        |
-| Ậậ     |                                       |  `A/a` + `◌̂ ` + `◌̣ ` | `A4/a4`        |
-| Ẫẫ     |                                       |  `A/a` + `◌̂ ` + `◌̃ ` | `A5/a5`        |
+| Ấấ     |                                       |  `A/a` + `◌̂ ` + `◌́ ` | `AAS/aas` or `A1/a1`        |
+| Ầầ     |                                       |  `A/a` + `◌̂ ` + `◌̀ ` | `AAF/aaf` or `A2/a2`        |
+| Ẩẩ     |                                       |  `A/a` + `◌̂ ` + `◌̉ ` | `AAR/aar` or `A3/a3`        |
+| Ậậ     |                                       |  `A/a` + `◌̂ ` + `◌̣ ` | `AAJ/aaj` or `A4/a4`        |
+| Ẫẫ     |                                       |  `A/a` + `◌̂ ` + `◌̃ ` | `AAX/aax` or `A5/a5`        |
 | Ăă     | <kbd>RAlt A/a</kbd>                   |  `A/a` + `◌̆ `        | `AW/aw`        |
-| Ắắ     |                                       |  `A/a` + `◌̆ ` + `◌́ ` | `Q1/Q1`        |
-| Ằằ     |                                       |  `A/a` + `◌̆ ` + `◌̀ ` | `Q2/q2`        |
-| Ẳẳ     |                                       |  `A/a` + `◌̆ ` + `◌̉ ` | `Q3/q3`        |
-| Ặặ     |                                       |  `A/a` + `◌̆ ` + `◌̣ ` | `Q4/q4`        |
-| Ẵẵ     |                                       |  `A/a` + `◌̆ ` + `◌̃ ` | `Q5/q5`        |
+| Ắắ     |                                       |  `A/a` + `◌̆ ` + `◌́ ` | `AWS/aws` or `Q1/Q1`        |
+| Ằằ     |                                       |  `A/a` + `◌̆ ` + `◌̀ ` | `AWF/awf` or `Q2/q2`        |
+| Ẳẳ     |                                       |  `A/a` + `◌̆ ` + `◌̉ ` | `AWR/awr` or `Q3/q3`        |
+| Ặặ     |                                       |  `A/a` + `◌̆ ` + `◌̣ ` | `AWJ/awj` or `Q4/q4`        |
+| Ẵẵ     |                                       |  `A/a` + `◌̆ ` + `◌̃ ` | `AWX/awx` or `Q5/q5`        |
 | Ãã     | <kbd>RAlt RShift LShift A/a</kbd>     |  `A/a` + `◌̃ `        | `AX/ax`        |
 | Ạạ     |                                       |  `A/a` + `◌̣ `        | `AJ/aj`        |
 | Ảả     |                                       |  `A/a` + `◌̉ `        | `AR/ar`        |
@@ -184,28 +184,28 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Óó     | <kbd>LAlt O/o</kbd>                   |  `O/o` + `◌́ `        | `OS/os`        |
 | Òò     | <kbd>RShift O/o</kbd>                 |  `O/o` + `◌̀ `        | `OF/of`        |
 | Ôô     | <kbd>RAlt LAlt A/a</kbd>              |  `O/o` + `◌̂ `        | `OO/oo`        |
-| Ốố     |                                       |  `O/o` + `◌̂ ` + `◌́ ` | `O1/o1`        |
-| Ồồ     |                                       |  `O/o` + `◌̂ ` + `◌̀ ` | `O2/o2`        |
-| Ổổ     |                                       |  `O/o` + `◌̂ ` + `◌̉ ` | `O3/o3`        |
-| Ộộ     |                                       |  `O/o` + `◌̂ ` + `◌̣ ` | `O4/o4`        |
-| Ỗỗ     |                                       |  `O/o` + `◌̂ ` + `◌̃ ` | `O5/o5`        |
+| Ốố     |                                       |  `O/o` + `◌̂ ` + `◌́ ` | `OOS/oos` or `O1/o1`        |
+| Ồồ     |                                       |  `O/o` + `◌̂ ` + `◌̀ ` | `OOF/oof` or `O2/o2`        |
+| Ổổ     |                                       |  `O/o` + `◌̂ ` + `◌̉ ` | `OOR/oor` or `O3/o3`        |
+| Ộộ     |                                       |  `O/o` + `◌̂ ` + `◌̣ ` | `OOJ/ooj` or `O4/o4`        |
+| Ỗỗ     |                                       |  `O/o` + `◌̂ ` + `◌̃ ` | `OOX/oox` or `O5/o5`        |
 | Ơơ     |                                       |  `O/o` + `◌̆ `        | `OW/ow`        |
-| Ớớ     |                                       |  `O/o` + `◌̛ ` + `◌́ ` | `P1/p1`        |
-| Ờờ     |                                       |  `O/o` + `◌̛ ` + `◌̀ ` | `P2/p2`        |
-| Ởở     |                                       |  `O/o` + `◌̛ ` + `◌̉ ` | `P3/p3`        |
-| Ợợ     |                                       |  `O/o` + `◌̛ ` + `◌̣ ` | `P4/p4`        |
-| Ỡỡ     |                                       |  `O/o` + `◌̛ ` + `◌̃ ` | `P5/p5`        |
+| Ớớ     |                                       |  `O/o` + `◌̛ ` + `◌́ ` | `OWS/ows` or `P1/p1`        |
+| Ờờ     |                                       |  `O/o` + `◌̛ ` + `◌̀ ` | `OWF/owf` or `P2/p2`        |
+| Ởở     |                                       |  `O/o` + `◌̛ ` + `◌̉ ` | `OWR/owr` or `P3/p3`        |
+| Ợợ     |                                       |  `O/o` + `◌̛ ` + `◌̣ ` | `OWJ/owj` or `P4/p4`        |
+| Ỡỡ     |                                       |  `O/o` + `◌̛ ` + `◌̃ ` | `OWX/owx` or `P5/p5`        |
 | Õõ     | <kbd>RAlt RShift LShift O/o</kbd>     |  `O/o` + `◌̃ `        | `OX/ox`        |
 | Ọọ     |                                       |  `O/o` + `◌̣ `        | `OJ/oj`        |
 | Ỏỏ     |                                       |  `O/o` + `◌̉ `        | `OR/or`        |
 | Úú     | <kbd>LAlt U/u</kbd>                   |  `U/u` + `◌́ `        | `US/us`        |
 | Ùù     | <kbd>RShift U/u</kbd>                 |  `U/u` + `◌̀ `        | `UF/uf`        |
 | Ưư     |                                       |  `U/u` + `◌̆ `        | `UW/uw`        |
-| Ứứ     |                                       |  `U/u` + `◌̛ ` + `◌́ ` | `U1/u5`        |
-| Ừừ     |                                       |  `U/u` + `◌̛ ` + `◌̀ ` | `U2/u5`        |
-| Ửử     |                                       |  `U/u` + `◌̛ ` + `◌̉ ` | `U3/u5`        |
-| Ựự     |                                       |  `U/u` + `◌̛ ` + `◌̣ ` | `U4/u5`        |
-| Ữữ     |                                       |  `U/u` + `◌̛ ` + `◌̃ ` | `U5/u5`        |
+| Ứứ     |                                       |  `U/u` + `◌̛ ` + `◌́ ` | `UWS/uws` or `U1/u5`        |
+| Ừừ     |                                       |  `U/u` + `◌̛ ` + `◌̀ ` | `UWF/uwf` or `U2/u5`        |
+| Ửử     |                                       |  `U/u` + `◌̛ ` + `◌̉ ` | `UWR/uwr` or `U3/u5`        |
+| Ựự     |                                       |  `U/u` + `◌̛ ` + `◌̣ ` | `UWJ/uwj` or `U4/u5`        |
+| Ữữ     |                                       |  `U/u` + `◌̛ ` + `◌̃ ` | `UWX/uwx` or `U5/u5`        |
 | Ũũ     | <kbd>RAlt RShift LShift U/u</kbd>     |  `U/u` + `◌̃ `        | `UX/ux`        |
 | Ụụ     |                                       |  `U/u` + `◌̣ `        | `UJ/uj`        |
 | Ủủ     |                                       |  `U/u` + `◌̉ `        | `UR/ur`        |
