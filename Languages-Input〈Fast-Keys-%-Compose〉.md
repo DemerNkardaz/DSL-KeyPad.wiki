@@ -221,23 +221,23 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 |--------------------|------------------------------|---------------------------|
 | ƯƠ, ươ             | `WUO/wuo`                    | `Swuong` → `Sương`        |
 | ƯƠ(‐NG), ươ(‐ng)   | `UONGW/uongw`                | `Huongw` → `Hương`        |
-| ƯỚ(‐NG), ướ(‐ng)   | `UONG1/uong1`                | `Vuong1` → `Vướng`        |
-| ƯỜ(‐NG), ườ(‐ng)   | `UONG2/uong2`                | `Duong2` → `Dường`        |
-| ƯỞ(‐NG), ưở(‐ng)   | `UONG3/uong3`                | `Uong3` → `Ưởng`          |
-| ƯỢ(‐NG), ượ(‐ng)   | `UONG4/uong4`                | `Nguong4` → `Ngượng`      |
-| ƯỠ(‐NG), ưỡ(‐ng)   | `UONG5/uong5`                |                           |
+| ƯỚ(‐NG), ướ(‐ng)   | `UONGWS/uongws` or `UONG1/uong1`                | `Vuong1` → `Vướng`        |
+| ƯỜ(‐NG), ườ(‐ng)   | `UONGWF/uongwf` or `UONG2/uong2`                | `Duong2` → `Dường`        |
+| ƯỞ(‐NG), ưở(‐ng)   | `UONGWR/uongwr` or `UONG3/uong3`                | `Uong3` → `Ưởng`          |
+| ƯỢ(‐NG), ượ(‐ng)   | `UONGWJ/uongwj` or `UONG4/uong4`                | `Nguong4` → `Ngượng`      |
+| ƯỠ(‐NG), ưỡ(‐ng)   | `UONGWX/uongwx` or `UONG5/uong5`                |                           |
 | ƯÔ(‐C), ưô(‐c)     | `UOCW/uocw`                  |                           |
-| ƯỐ(‐C), ưố(‐c)     | `UOC1/uoc1`                  |                           |
-| ƯỒ(‐C), ưồ(‐c)     | `UOC2/uoc2`                  |                           |
-| ƯỔ(‐C), ưổ(‐c)     | `UOC3/uoc3`                  |                           |
-| ƯỘ(‐C), ưộ(‐c)     | `UOC4/uoc4`                  |                           |
-| ƯỖ(‐C), ưỗ(‐c)     | `UOC5/uoc5`                  |                           |
+| ƯỐ(‐C), ưố(‐c)     | `UOCWS/uocws` or `UOC1/uoc1`                  |                           |
+| ƯỒ(‐C), ưồ(‐c)     | `UOCWF/uocwf` or `UOC2/uoc2`                  |                           |
+| ƯỔ(‐C), ưổ(‐c)     | `UOCWR/uocwr` or `UOC3/uoc3`                  |                           |
+| ƯỘ(‐C), ưộ(‐c)     | `UOCWJ/uocwj` or `UOC4/uoc4`                  |                           |
+| ƯỖ(‐C), ưỗ(‐c)     | `UOCWX/uocwx` or `UOC5/uoc5`                  |                           |
 | ƯƠ(‐C), ươ(‐c)     | `UPCW/upcw`                  |                           |
-| ƯỚ(‐C), ướ(‐c)     | `UPC1/upc1`                  |                           |
-| ƯỜ(‐C), ườ(‐c)     | `UPC2/upc2`                  |                           |
-| ƯỞ(‐C), ưở(‐c)     | `UPC3/upc3`                  |                           |
-| ƯỢ(‐C), ượ(‐c)     | `UPC4/upc4`                  | `DDupc4` → `Được`         |
-| ƯỠ(‐C), ưỡ(‐c)     | `UPC5/upc5`                  |                           |
+| ƯỚ(‐C), ướ(‐c)     | `UPCWS/upcws` or `UPC1/upc1`                  |                           |
+| ƯỜ(‐C), ườ(‐c)     | `UPCWF/upcwf` or `UPC2/upc2`                  |                           |
+| ƯỞ(‐C), ưở(‐c)     | `UPCWR/upcwr` or `UPC3/upc3`                  |                           |
+| ƯỢ(‐C), ượ(‐c)     | `UPCWJ/upcwj` or `UPC4/upc4`                  | `DDupc4` → `Được`         |
+| ƯỠ(‐C), ưỡ(‐c)     | `UPCWX/upcwx` or `UPC5/upc5`                  |                           |
 
 ### [Jơrai](https://en.wikipedia.org/wiki/Jarai_language) Extension
 
