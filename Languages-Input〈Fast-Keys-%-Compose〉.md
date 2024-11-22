@@ -236,7 +236,7 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | ƯỚ(‐C), ướ(‐c)     | `UPC1/upc1`                  |                           |
 | ƯỜ(‐C), ườ(‐c)     | `UPC2/upc2`                  |                           |
 | ƯỞ(‐C), ưở(‐c)     | `UPC3/upc3`                  |                           |
-| ƯỢ(‐C), ượ(‐c)     | `UPC4/upc4`                  |                           |
+| ƯỢ(‐C), ượ(‐c)     | `UPC4/upc4`                  | `DDupc4` → `Được`         |
 | ƯỠ(‐C), ưỡ(‐c)     | `UPC5/upc5`                  |                           |
 
 ### [Jơrai](https://en.wikipedia.org/wiki/Jarai_language) Extension
