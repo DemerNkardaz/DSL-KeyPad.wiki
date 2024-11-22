@@ -142,6 +142,9 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 **Note:** It has own input mode (<kbd>RAlt F2</kbd>) for easier writing. “Sequence” is a what you need to input to achieve following letter.
 You can use “\” for avoid replacement: “AA” fill give you “Â”, but “A\A” will be “AA”.
 
+**Примечание:** Для вьетнамского есть собственный режим ввода (<kbd>RAlt F2</kbd>), облегающий письмо. «Sequence» обозначает то, какую последовательность символов необходимо ввести для получения соответствующего знака.
+Можно использовать «\» для экранирования ввода и предотвращения замен: «AA» станет «Â», в то время как «A\A» будет «AA».
+
 | Symbol | Combination                           | Composition          | Sequence       |
 |--------|---------------------------------------|----------------------|----------------|
 | Áá     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `        | `AS/as`        |
@@ -212,6 +215,12 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 | Ỵỵ     |                                       |  `Y/y` + `◌̣ `        | `YJ/yj`        |
 | Ỷỷ     |                                       |  `Y/y` + `◌̉ `        | `YR/yr`        |
 
+**Extra**
+
+| Symbol | Extra Sequence           | Sample                |
+|--------|--------------------------|-----------------------|
+| ƯƠươ   | `WUO/wuo`                | `Swuong` → `Sương`    |
+
 ### [Jơrai](https://en.wikipedia.org/wiki/Jarai_language) Extension
 
 | Symbol | Combination                           | Composition    | Sequence       |
@@ -233,6 +242,10 @@ You can use “\” for avoid replacement: “AA” fill give you “Â”, but
 
 **Note:** It has own input mode (<kbd>RAlt RShift F2</kbd>) for easier writing. “Sequence” is a what you need to input to achieve following letter.
 You can use “\” for avoid replacement: “AA” fill give you “Ā”, but “A\A” will be “AA”.
+
+**Примечание:** Для пиньиня есть собственный режим ввода (<kbd>RAlt RShift F2</kbd>), облегающий письмо. «Sequence» обозначает то, какую последовательность символов необходимо ввести для получения соответствующего знака.
+Можно использовать «\» для экранирования ввода и предотвращения замен: «AA» станет «Ā», в то время как «A\A» будет «AA».
+
 
 | Symbol | Combination                           | Composition           | Sequence       |
 |--------|---------------------------------------|-----------------------|----------------|
