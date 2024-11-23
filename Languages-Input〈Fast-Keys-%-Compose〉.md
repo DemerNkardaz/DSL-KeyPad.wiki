@@ -142,7 +142,7 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 **Note:** It has own input mode (<kbd>RAlt F2</kbd>) for easier writing. “Sequence” is a what you need to input to achieve following letter.
 You can use “\” for avoid replacement: “AA” fill give you “Â”, but “A\A” will be “AA”.
 
-The input mode has an “advanced” setting that allows you to change the tone of an already entered character. For example: ÂW → Ă, ĂA → Â, ẶA → Ậ, ẨW → Ẳ. It can be enabled via set `ScriptProcessorAdvancedMode=True` in cofiguration ini file’s [Settings] section.
+The input mode has an “advanced” setting that allows you to change the tone of an already entered character. For example: ÂW → Ă, ĂA → Â, ẶA → Ậ, ẨW → Ẳ; or ẬZ → ÂZ → A. It can be enabled via set `ScriptProcessorAdvancedMode=True` in cofiguration ini file’s [Settings] section.
 
 **Примечание:** Для вьетнамского есть собственный режим ввода (<kbd>RAlt F2</kbd>), облегающий письмо. «Sequence» обозначает то, какую последовательность символов необходимо ввести для получения соответствующего знака.
 Можно использовать «\» для экранирования ввода и предотвращения замен: «AA» станет «Â», в то время как «A\A» будет «AA».
