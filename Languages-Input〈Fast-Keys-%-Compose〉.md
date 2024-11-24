@@ -223,7 +223,7 @@ The input mode has an “advanced” setting that allows you to change the tone 
 
 | Symbol             | Extra Sequence                                | Sample                    |
 |--------------------|-----------------------------------------------|---------------------------|
-| ƯƠ, ươ             | `UOW/uow`                                     | `Swuong` → `Sương`        |
+| ƯƠ, ươ             | `UOW/uow`                                     | `Suowng` → `Sương`        |
 | ƯƠ(‐NG), ươ(‐ng)   | `UONGW/uongw`                                 | `Huongw` → `Hương`        |
 | ƯỚ(‐NG), ướ(‐ng)   | `UONGWS/uongws` or `UONG1/uong1`              | `Vuong1` → `Vướng`        |
 | ƯỜ(‐NG), ườ(‐ng)   | `UONGWF/uongwf` or `UONG2/uong2`              | `Duong2` → `Dường`        |
