@@ -147,6 +147,8 @@ The input mode has an “advanced” setting that allows you to change the tone 
 **Примечание:** Для вьетнамского есть собственный режим ввода (<kbd>RAlt F2</kbd>), облегающий письмо. «Sequence» обозначает то, какую последовательность символов необходимо ввести для получения соответствующего знака.
 Можно использовать «\» для экранирования ввода и предотвращения замен: «AA» станет «Â», в то время как «A\A» будет «AA».
 
+Режим ввода обладает опциональной «расширенной» настройкой, позволяющей менять тон введённого знака, например: ÂW → Ă, ĂA → Â, ẶA → Ậ, ẨW → Ẳ; or ẬZ → ÂZ → A. Активировать настройку можно установив `ScriptProcessorAdvancedMode=True` в файле конфигурации.
+
 | Symbol | Combination                           | Composition          | Sequence                    |
 |--------|---------------------------------------|----------------------|-----------------------------|
 | Áá     | <kbd>LAlt A/a</kbd>                   |  `A/a` + `◌́ `        | `AS/as`                     |
@@ -219,22 +221,22 @@ The input mode has an “advanced” setting that allows you to change the tone 
 
 **Extra sequences**
 
-| Symbol             | Extra Sequence               | Sample                    |
-|--------------------|------------------------------|---------------------------|
-| ƯƠ, ươ             | `WUO/wuo`                    | `Swuong` → `Sương`        |
-| ƯƠ(‐NG), ươ(‐ng)   | `UONGW/uongw`                | `Huongw` → `Hương`        |
-| ƯỚ(‐NG), ướ(‐ng)   | `UONGWS/uongws` or `UONG1/uong1`                | `Vuong1` → `Vướng`        |
-| ƯỜ(‐NG), ườ(‐ng)   | `UONGWF/uongwf` or `UONG2/uong2`                | `Duong2` → `Dường`        |
-| ƯỞ(‐NG), ưở(‐ng)   | `UONGWR/uongwr` or `UONG3/uong3`                | `Uong3` → `Ưởng`          |
-| ƯỢ(‐NG), ượ(‐ng)   | `UONGWJ/uongwj` or `UONG4/uong4`                | `Nguong4` → `Ngượng`      |
-| ƯỠ(‐NG), ưỡ(‐ng)   | `UONGWX/uongwx` or `UONG5/uong5`                |                           |
-| ƯÔ(‐C), ưô(‐c)     | `UOCW/uocw`                  |                           |
+| Symbol             | Extra Sequence                                | Sample                    |
+|--------------------|-----------------------------------------------|---------------------------|
+| ƯƠ, ươ             | `UOW/uow`                                     | `Swuong` → `Sương`        |
+| ƯƠ(‐NG), ươ(‐ng)   | `UONGW/uongw`                                 | `Huongw` → `Hương`        |
+| ƯỚ(‐NG), ướ(‐ng)   | `UONGWS/uongws` or `UONG1/uong1`              | `Vuong1` → `Vướng`        |
+| ƯỜ(‐NG), ườ(‐ng)   | `UONGWF/uongwf` or `UONG2/uong2`              | `Duong2` → `Dường`        |
+| ƯỞ(‐NG), ưở(‐ng)   | `UONGWR/uongwr` or `UONG3/uong3`              | `Uong3` → `Ưởng`          |
+| ƯỢ(‐NG), ượ(‐ng)   | `UONGWJ/uongwj` or `UONG4/uong4`              | `Nguong4` → `Ngượng`      |
+| ƯỠ(‐NG), ưỡ(‐ng)   | `UONGWX/uongwx` or `UONG5/uong5`              |                           |
+| ƯÔ(‐C), ưô(‐c)     | `UOCW/uocw`                                   |                           |
 | ƯỐ(‐C), ưố(‐c)     | `UOCWS/uocws` or `UOC1/uoc1`                  |                           |
 | ƯỒ(‐C), ưồ(‐c)     | `UOCWF/uocwf` or `UOC2/uoc2`                  |                           |
 | ƯỔ(‐C), ưổ(‐c)     | `UOCWR/uocwr` or `UOC3/uoc3`                  |                           |
 | ƯỘ(‐C), ưộ(‐c)     | `UOCWJ/uocwj` or `UOC4/uoc4`                  |                           |
 | ƯỖ(‐C), ưỗ(‐c)     | `UOCWX/uocwx` or `UOC5/uoc5`                  |                           |
-| ƯƠ(‐C), ươ(‐c)     | `UPCW/upcw`                  |                           |
+| ƯƠ(‐C), ươ(‐c)     | `UPCW/upcw`                                   |                           |
 | ƯỚ(‐C), ướ(‐c)     | `UPCWS/upcws` or `UPC1/upc1`                  |                           |
 | ƯỜ(‐C), ườ(‐c)     | `UPCWF/upcwf` or `UPC2/upc2`                  |                           |
 | ƯỞ(‐C), ưở(‐c)     | `UPCWR/upcwr` or `UPC3/upc3`                  |                           |
@@ -263,9 +265,12 @@ The input mode has an “advanced” setting that allows you to change the tone 
 **Note:** It has own input mode (<kbd>RAlt RShift F2</kbd>) for easier writing. “Sequence” is a what you need to input to achieve following letter.
 You can use “\” for avoid replacement: “AA” fill give you “Ā”, but “A\A” will be “AA”.
 
+The input mode has an “advanced” setting that allows you to change the tone of an already entered character. For example: ĀF → À, ǓU → Ū, ǛS → Ǘ. It can be enabled via set `ScriptProcessorAdvancedMode=True` in cofiguration ini file’s [Settings] section.
+
 **Примечание:** Для пиньиня есть собственный режим ввода (<kbd>RAlt RShift F2</kbd>), облегающий письмо. «Sequence» обозначает то, какую последовательность символов необходимо ввести для получения соответствующего знака.
 Можно использовать «\» для экранирования ввода и предотвращения замен: «AA» станет «Ā», в то время как «A\A» будет «AA».
 
+Режим ввода обладает опциональной «расширенной» настройкой, позволяющей менять тон введённого знака, например: ĀF → À, ǓU → Ū, ǛS → Ǘ. Активировать настройку можно установив `ScriptProcessorAdvancedMode=True` в файле конфигурации.
 
 | Symbol | Combination                           | Composition           | Sequence       |
 |--------|---------------------------------------|-----------------------|----------------|
