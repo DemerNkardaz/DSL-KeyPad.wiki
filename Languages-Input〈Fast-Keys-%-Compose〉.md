@@ -221,6 +221,10 @@ The input mode has an “advanced” setting that allows you to change the tone 
 
 **Extra sequences**
 
+
+<img src="UtilityFiles/DSLKeyPad_App_Icons/DSLKeyPad.app_glagolitic.ico" alt="" width="100">
+
+
 | Symbol             | Extra Sequence                                | Sample                    |
 |--------------------|-----------------------------------------------|---------------------------|
 | ƯƠ, ươ             | `UOW/uow`                                     | `Suowng` → `Sương`        |
