@@ -73,7 +73,7 @@ This page contains guides how to use “Fast Keys/Compose” to write on various
 
 ***
 
-# Languages
+# Latin Script
 
 ## Limba Românească
 
@@ -305,3 +305,42 @@ The input mode has an “advanced” setting that allows you to change the tone 
 | Ǖǖ     |                                       |  `U/u` + `◌̈ ` + `◌̄ `  | `U8U/u8u` or `U4/u4`        |
 
 
+# Кириллица
+
+
+# ᚱᚢᚾ
+
+## ᚠᚢᚦᚨᚱᚲ
+
+| Name        | Symbol | Combination       |
+|-------------|--------|-------------------|
+| Ansuz       | ᚨ      | <kbd>A</kbd>                 |
+| Berkanan    | ᛒ      | <kbd>B</kbd>                 |
+| Dagaz       | ᛞ      | <kbd>D</kbd>                 |
+| Ehwaz       | ᛖ      | <kbd>E</kbd>                 |
+| Fehu        | ᚠ      | <kbd>F</kbd>                 |
+| Gebō        | ᚷ      | <kbd>G</kbd>                 |
+| Hagalaz     | ᚺ      | <kbd>H</kbd>                 |
+| Isaz        | ᛁ      | <kbd>I</kbd>                 |
+| Eihwaz      | ᛇ      | <kbd>RShift I</kbd>          |
+| Jēra        | ᛃ      | <kbd>J</kbd>                 |
+| Kenaz       | ᚲ      | <kbd>K</kbd>                 |
+| Laguz       | ᛚ      | <kbd>L</kbd>                 |
+| Mannaz      | ᛗ      | <kbd>M</kbd>                 |
+| Naudiz      | ᚾ      | <kbd>N</kbd>                 |
+| Ingwaz      | ᛜ      | <kbd>RShift N</kbd>          |
+| Ōþalą       | ᛟ      | <kbd>O</kbd>                  |
+| Petþō       | ᛈ      | <kbd>P</kbd>                 |
+| Raidō       | ᚱ      | <kbd>R</kbd>                 |
+| Sōwilō      | ᛊ      | <kbd>S</kbd>                 |
+| Tēwaz       | ᛏ      | <kbd>T</kbd>                 |
+| Þurisaz     | ᚦ      | <kbd>RShift T</kbd>          |
+| Ūruz        | ᚢ      | <kbd>T</kbd>                 |
+| Ƿunjō       | ᚹ      | <kbd>U</kbd>                 |
+| Algiz       | ᛉ      | <kbd>V</kbd>                 |
+
+## ᚠᚢᚦᚩᚱᚳ
+
+## ᚠᚢᚦᚨᚱᚲ (Younger)
+
+## Medieval
