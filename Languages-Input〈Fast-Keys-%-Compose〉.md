@@ -313,7 +313,7 @@ The input mode has an “advanced” setting that allows you to change the tone 
 
 # ᚱᚢᚾ
 
-<img src="https://github.com/DemerNkardaz/DSL-KeyPad/blob/main/__dev/DSLKeyPad_App_Icons/DSLKeyPad.app_norse.ico" alt="" width="64" align="left">
+<img src="https://github.com/DemerNkardaz/DSL-KeyPad/blob/main/__dev/DSLKeyPad_App_Icons/DSLKeyPad.app_norse.ico" alt="" width="100" align="left">
 
 Germanic/Anglo‐Saxon runes can be typed using a dedicated activatable mode on <kbd>RCtrl + 1</kbd>.
 
@@ -322,8 +322,8 @@ Germanic/Anglo‐Saxon runes can be typed using a dedicated activatable mode on 
 
 ## ᚠᚢᚦᚨᚱᚲ
 
-| Name        | Symbol | Combination       |
-|-------------|--------|-------------------|
+| Name        | Symbol | Combination                  |
+|-------------|--------|------------------------------|
 | Ansuz       | ᚨ      | <kbd>A</kbd>                 |
 | Berkanan    | ᛒ      | <kbd>B</kbd>                 |
 | Dagaz       | ᛞ      | <kbd>D</kbd>                 |
@@ -339,7 +339,7 @@ Germanic/Anglo‐Saxon runes can be typed using a dedicated activatable mode on 
 | Mannaz      | ᛗ      | <kbd>M</kbd>                 |
 | Naudiz      | ᚾ      | <kbd>N</kbd>                 |
 | Ingwaz      | ᛜ      | <kbd>RShift N</kbd>          |
-| Ōþalą       | ᛟ      | <kbd>O</kbd>                  |
+| Ōþalą       | ᛟ      | <kbd>O</kbd>                 |
 | Petþō       | ᛈ      | <kbd>P</kbd>                 |
 | Raidō       | ᚱ      | <kbd>R</kbd>                 |
 | Sōwilō      | ᛊ      | <kbd>S</kbd>                 |
@@ -350,6 +350,25 @@ Germanic/Anglo‐Saxon runes can be typed using a dedicated activatable mode on 
 | Algiz       | ᛉ      | <kbd>V</kbd>                 |
 
 ## ᚠᚢᚦᚩᚱᚳ
+
+| Name        | Symbol | Combination                  |
+|-------------|--------|------------------------------|
+| As          | ᚪ      | <kbd>LShift A</kbd>          |
+| Æsc         | ᚫ      | <kbd>RShift A</kbd>          |
+| Cēn         | ᚳ      | <kbd>C</kbd>                 |
+| Ear         | ᛠ      | <kbd>LShift E</kbd>          |
+| Gār         | ᚸ      | <kbd>LShift G</kbd>          |
+| Hægl        | ᚻ      | <kbd>LShift H</kbd>          |
+| Gēr         | ᛄ      | <kbd>LShift J</kbd>          |
+| Gēr/Īor     | ᛡ      | <kbd>RShift J</kbd>          |
+| Cealc       | ᛤ      | <kbd>LShift K</kbd>          |
+| Calc        | ᛣ      | <kbd>RShift K</kbd>          |
+| Ing         | ᛝ      | <kbd>LShift N</kbd>          |
+| Ōs          | ᚩ      | <kbd>LShift O</kbd>          |
+| Cƿeorþ      | ᛢ      | <kbd>Q</kbd>                 |
+| Sigel       | ᛋ      | <kbd>LShift S</kbd>          |
+| Stan        | ᛥ      | <kbd>RShift S</kbd>          |
+| Ȳr          | ᚣ      | <kbd>LShift Y</kbd>          |
 
 ## ᚠᚢᚦᚨᚱᚲ (Younger)
 
