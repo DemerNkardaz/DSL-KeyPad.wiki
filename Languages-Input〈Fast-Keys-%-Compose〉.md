@@ -304,9 +304,14 @@ The input mode has an “advanced” setting that allows you to change the tone 
 | Ǚǚ     |                                       |  `U/u` + `◌̈ ` + `◌̌ `  | `U8V/u8v` or `U3/u3`        |
 | Ǖǖ     |                                       |  `U/u` + `◌̈ ` + `◌̄ `  | `U8U/u8u` or `U4/u4`        |
 
+---
 
 # Кириллица
 
+
+---
+
+<img src="https://github.com/DemerNkardaz/DSL-KeyPad/blob/main/__dev/DSLKeyPad_App_Icons/DSLKeyPad.app_norse.ico" alt="" width="100" align="right">
 
 # ᚱᚢᚾ
 
