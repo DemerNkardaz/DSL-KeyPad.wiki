@@ -418,4 +418,12 @@ Germanic/Anglo‐Saxon runes can be typed using a dedicated activatable mode on 
 | X            | ᛪ      | <kbd>RAlt LAlt X</kbd>          |
 | Z            | ᛎ      | <kbd>RAlt LAlt Z</kbd>          |
 
+## Misc
+
+| Symbol | Combination               |
+|--------|---------------------------|
+| ᛫      | <kbd>RAlt .</kbd>         |
+| ᛭      | <kbd>RAlt ,</kbd>        |
+| ᛬      | <kbd>RAlt Space</kbd>     |
+
 ---
