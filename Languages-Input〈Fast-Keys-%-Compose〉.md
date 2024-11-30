@@ -391,7 +391,7 @@ Germanic/Anglo‐Saxon runes can be typed using a dedicated activatable mode on 
 | Yr           | ᛧ      | <kbd>RAlt LShift Y</kbd>        |
 | Icelandic Yr | ᚤ      | <kbd>RShift Y</kbd>            |
 ||||
-|--------------|--------|---------------------------------|
+||||
 | E            | ᛂ      | <kbd>RAlt E</kbd>               |
 | Eth          | ᚧ      | <kbd>RAlt D</kbd>               |
 | D            | ᛑ      | <kbd>RAlt LShift D</kbd>        |
