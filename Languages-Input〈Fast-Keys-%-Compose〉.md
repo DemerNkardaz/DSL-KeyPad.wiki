@@ -372,4 +372,23 @@ Germanic/Anglo‐Saxon runes can be typed using a dedicated activatable mode on 
 
 ## ᚠᚢᚦᚨᚱᚲ (Younger)
 
+## Calendar
+
+| Name            | Symbol | Combination                  |
+|-----------------|--------|------------------------------|
+| Arlaug (17)     | ᛮ      | <kbd>RAlt 7</kbd>            |
+| Tvímaður (18)   | ᛯ      | <kbd>RAlt 7</kbd>            |
+| Belgþor (19)    | ᛰ      | <kbd>RAlt 7</kbd>            |
+
 ## Medieval
+
+| Name         | Symbol | Combination                    |
+|--------------|--------|--------------------------------|
+| Si           | ᛍ      | <kbd>RAlt LAlt C</kbd>          |
+| Dotted‐En    | ᛀ      | <kbd>RAlt LAlt N</kbd>          |
+| On           | ᚰ      | <kbd>RAlt LAlt O</kbd>          |
+| O            | ᚮ      | <kbd>RAlt LAlt RShift O</kbd>   |
+| X            | ᛪ      | <kbd>RAlt LAlt X</kbd>          |
+| Z            | ᛎ      | <kbd>RAlt LAlt Z</kbd>          |
+
+---
