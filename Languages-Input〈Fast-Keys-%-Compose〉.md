@@ -311,7 +311,7 @@ The input mode has an “advanced” setting that allows you to change the tone 
 
 ---
 
-<img src="https://github.com/DemerNkardaz/DSL-KeyPad/blob/main/__dev/DSLKeyPad_App_Icons/DSLKeyPad.app_norse.ico" alt="" width="100" align="right">
+<img src="https://github.com/DemerNkardaz/DSL-KeyPad/blob/main/__dev/DSLKeyPad_App_Icons/DSLKeyPad.app_norse.ico" alt="" width="100" align="left">
 
 # ᚱᚢᚾ
 
