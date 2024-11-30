@@ -372,6 +372,33 @@ Germanic/Anglo‐Saxon runes can be typed using a dedicated activatable mode on 
 
 ## ᚠᚢᚦᚨᚱᚲ (Younger)
 
+| Name        | Symbol | Combination                     |
+|-------------|--------|---------------------------------|
+| Ár           | ᛅ      | <kbd>RAlt A</kbd>               |
+| Ár           | ᛆ      | <kbd>RAlt LShift A</kbd>        |
+| Bjarkan      | ᛓ      | <kbd>RAlt LShift B</kbd>        |
+| Hagall       | ᚼ      | <kbd>RAlt H</kbd>               |
+| Hagall       | ᚽ      | <kbd>RAlt LShift H</kbd>        |
+| Kaun         | ᚴ      | <kbd>RAlt K</kbd>               |
+| Maðr         | ᛘ      | <kbd>RAlt M</kbd>               |
+| Nauðr        | ᚿ      | <kbd>RAlt LShift N</kbd>        |
+| Óss          | ᚬ      | <kbd>RAlt O</kbd>               |
+| Óss          | ᚭ      | <kbd>RAlt LShift O</kbd>        |
+| Sól          | ᛌ      | <kbd>RAlt LShift S</kbd>        |
+| Týr          | ᛐ      | <kbd>RAlt LShift T</kbd>        |
+| Úr           | ᚤ      | <kbd>Y</kbd>                    |
+| Yr           | ᛦ      | <kbd>RAlt Y</kbd>               |
+| Yr           | ᛧ      | <kbd>RAlt LShift Y</kbd>        |
+| Icelandic Yr | ᚤ      | <kbd>RShift Y</kbd>            |
+
+|--------------|--------|---------------------------------|
+| E            | ᛂ      | <kbd>RAlt E</kbd>               |
+| Eth          | ᚧ      | <kbd>RAlt D</kbd>               |
+| D            | ᛑ      | <kbd>RAlt LShift D</kbd>        |
+| L            | ᛛ      | <kbd>RAlt LShift L</kbd>        |
+| P            | ᛔ      | <kbd>RAlt LShift P</kbd>        |
+| V            | ᚡ      | <kbd>V</kbd>                    |
+
 ## Calendar
 
 | Name            | Symbol | Combination                  |
