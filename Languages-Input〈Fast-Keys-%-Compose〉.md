@@ -311,9 +311,14 @@ The input mode has an “advanced” setting that allows you to change the tone 
 
 ---
 
-<img src="https://github.com/DemerNkardaz/DSL-KeyPad/blob/main/__dev/DSLKeyPad_App_Icons/DSLKeyPad.app_norse.ico" alt="" width="100" align="left">
-
 # ᚱᚢᚾ
+
+<img src="https://github.com/DemerNkardaz/DSL-KeyPad/blob/main/__dev/DSLKeyPad_App_Icons/DSLKeyPad.app_norse.ico" alt="" width="64" align="left">
+
+Germanic/Anglo‐Saxon runes can be typed using a dedicated activatable mode on <kbd>RCtrl + 1</kbd>.
+
+Германские/Англо‐саксонские руны могут быть напечатаны с использованием отдельного режима, активируемого <kbd>RCtrl + 1</kbd>.
+
 
 ## ᚠᚢᚦᚨᚱᚲ
 
